@@ -6,13 +6,10 @@ function jugar(eleccionUsuario) {
 
     var opciones = ["piedra", "papel", "tijera"];
 
-    var eleccionMaquina = opciones[Math.floor(Math.random() * 3)];
+    var eleccionMaquina = opciones[Math.floor(Math.random() * opciones.length)];
 
-    document.getElementById("usuario").innerHTML =
-        "Tu elección: " + eleccionUsuario;
-
-    document.getElementById("maquina").innerHTML =
-        "Máquina: " + eleccionMaquina;
+    document.getElementById("usuario").innerHTML = "Tu elección: " + eleccionUsuario;
+    document.getElementById("maquina").innerHTML = "Máquina: " + eleccionMaquina;
 
     if (eleccionUsuario == eleccionMaquina) {
 
@@ -25,17 +22,16 @@ function jugar(eleccionUsuario) {
     ) {
 
         document.getElementById("mensaje").innerHTML = "¡Has ganado!";
-        puntosUsuario++;
+        puntosUsuario = puntosUsuario + 1;
 
     } else {
 
         document.getElementById("mensaje").innerHTML = "¡Has perdido!";
-        puntosMaquina++;
+        puntosMaquina = puntosMaquina + 1;
 
     }
 
     document.getElementById("puntosUsuario").innerHTML = puntosUsuario;
-
     document.getElementById("puntosMaquina").innerHTML = puntosMaquina;
 
 }
