@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mensaje>
+    <remite 
+    nombre="juan"
+    email="juan@example.com">
+    </remite>
+    <parrafo>
+        <felicidades_por_tu_ascenso></felicidades_por_tu_ascenso>
+    </parrafo>
+    <comentario> Hola esto es un comentario</comentario>
+    <destinatario
+    nombre="Pepe"
+    email="pepe@example.com">
+</destinatario>
+</mensaje>

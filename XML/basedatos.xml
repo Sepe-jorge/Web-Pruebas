@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tabla>
+    <linea id="1">
+<fecha> </fecha>
+<producto> </producto> 
+    <comprador> </comprador>
+    <unidades> </unidades>
+    <importe> </importe>
+    </linea>
+     <linea id="2">
+<fecha> </fecha>
+<producto> </producto> 
+    <comprador> </comprador>
+    <unidades> </unidades>
+    <importe> </importe>
+    </linea>
+     <linea id="3">
+<fecha> </fecha>
+<producto> </producto> 
+    <comprador> </comprador>
+    <unidades> </unidades>
+    <importe> </importe>
+    </linea>
+     <linea id="4">
+<fecha> </fecha>
+<producto> </producto> 
+    <comprador> </comprador>
+    <unidades> </unidades>
+    <importe> </importe>
+    </linea>
+     <linea id="5">
+<fecha> </fecha>
+<producto> </producto> 
+    <comprador> </comprador>
+    <unidades> </unidades>
+    <importe> </importe>
+    </linea>
+</tabla>

@@ -121,7 +121,7 @@ console.log("Número de productos:", productos.length);
 // Muestra el resultado por consola.
 // El resultado será true o false.
 
-// Escribe tu código aquí.
+// Escribe tu código aquí. 
 
 includesProducto = productos.includes("pan");
 console.log("¿El producto está disponible?", includesProducto);
