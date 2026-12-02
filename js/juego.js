@@ -20,10 +20,10 @@ function jugar(eleccionUsuario) {
         (eleccionUsuario == "papel" && eleccionMaquina == "piedra") ||
         (eleccionUsuario == "tijera" && eleccionMaquina == "papel")
     ) {
+puntosUsuario = puntosUsuario + 1;
 
-        document.getElementById("mensaje").innerHTML = "¡Has ganado!";
-        puntosUsuario = puntosUsuario + 1;
-
+        document.getElementById("mensaje").innerHTML = "¡Has ganado!"+
+        puntosUsuario;
     } else {
 
         document.getElementById("mensaje").innerHTML = "¡Has perdido!";

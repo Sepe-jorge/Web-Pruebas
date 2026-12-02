@@ -1,0 +1,18 @@
+"empleados": [
+    {
+        "id": "101",
+        "nombre": "juan",
+        "apellido": "perez",
+        "edad": 25,
+        "departamento": "Recursos Humanos",
+        "cargo": "Gerente"
+    },
+    {
+        "id": "102",
+        "nombre": "pedro",
+        "apellido": "pedrito",
+        "edad": 30,
+        "departamento": "Ventas",
+        "cargo": "Limpiador"
+    }
+]

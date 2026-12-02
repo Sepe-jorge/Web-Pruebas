@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="../XML/css/estilohardwareCatalog.css" type="text/css"?>
+<hardwareCatalog> 
+    <item id="1">
+        <tipo>procesador</tipo>
+        <marca>Intel</marca>
+        <modelo>Core i7</modelo>
+        <especificaciones> 8-core, 3.5 GHz </especificaciones>
+    </item>
+<item id="2">
+        <tipo>tarjeta gráfica</tipo>
+        <marca>NVIDIA</marca>
+        <modelo>GeForce RTX 3080</modelo>
+        <especificaciones>10 GB GDDR6X</especificaciones>
+    </item>
+    <item id="3">
+        <tipo>memoria RAM</tipo>
+        <marca>Corsair</marca>
+        <modelo>Vengeance LPX</modelo>
+        <especificaciones>16 GB DDR4, 3200 MHz</especificaciones>
+    </item>
+<item id="4">
+        <tipo>disco duro</tipo>
+        <marca>Seagate</marca>
+        <modelo>Barracuda</modelo>
+        <especificaciones>2 TB, 7200 RPM</especificaciones>
+    </item>
+    <item id="5">
+        <tipo>placa base</tipo>
+        <marca>ASUS</marca>
+        <modelo>ROG Strix Z590-E</modelo>
+        <especificaciones>ATX, LGA 1200</especificaciones>
+    </item>
+
+</hardwareCatalog>

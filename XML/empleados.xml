@@ -8,4 +8,12 @@
        <cargo>Gerente</cargo>
 
     </empleado>
+     <empleado id="102">
+        <nombre>pedro </nombre>
+        <apellido>pedrito</apellido>
+         <edad>30</edad>
+        <departamento>Ventas</departamento>
+       <cargo>Limpiador</cargo>
+
+    </empleado>
 </empleados>
